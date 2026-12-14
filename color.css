@@ -1,0 +1,6 @@
+#h1{background-color: aqua;} /* simple background color */
+#p1{background-color: rgb(100 100 100);} /* Background color using rgb (red, green and blue */
+#p2{background-color: rgba(255, 107, 98, 0.76);} /* using rgb + alpha jo ki transparency ke liye hota haii*/
+#p3{background-color: #F54927;} /* Background color using hexadecimal values*/
+.c1{background-color: hsl(0, 100%, 50%);} /* using hsl (hue, saturation and lightness */
+.a1{background-color: hsla(210, 09%, 50%, 0.4);} /* using hsla where a is alpha for transparency */
