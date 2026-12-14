@@ -1,4 +1,4 @@
-p{color: crimson; background-color: goldenrod;}
-#h1{color: blue;}
-.p1{background-color: aqua; color: brown;}
-p.p1,h1#hd{background-color: black; color: aliceblue;}
+p{color: crimson; background-color: goldenrod;} /* Element or Tag selector */
+#h1{color: blue;} /* ID Selector*/
+.p1{background-color: aqua; color: brown;} /* class selector */
+p.p1,h1#hd{background-color: black; color: aliceblue;} /* group selector*/
