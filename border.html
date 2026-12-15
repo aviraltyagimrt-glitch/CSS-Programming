@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border</title>
+    <style>
+        .h1
+        {
+            background-color: rgb(14, 199, 206);
+            border-style: solid; /* Border kis style ka hoga solid , dotted , dashed */
+            border-color: brown; /* Border kis color ka hoga */
+            border-width: 2px; /* Border kis width ka hoga */
+            border-radius: 8px; /* Border kis radius ka hoga matlab corner kitne round honge*/
+            height: 200px; /* Height kitni hogi pure box ki */
+            width: 470px; /* Width kitni hogi pure box ki */
+        }
+        #p1
+        {
+            border-style: solid;
+            border-color: aqua;
+            border-width: 2px;
+            width: 250px;
+            height: 200px;
+            background-color: chartreuse;
+        }
+        #p2
+        {
+            border-top: rgb(212, 56, 255) solid 4px; /* Border khali top par hoga */
+            background-color: crimson;
+        }
+        span
+        {
+            border-style: solid;
+            border-color: black;
+            border-width: 3px;
+            border-radius: 7px;
+            height: 100px; /* Height and Width doesnot work with span tag because it's an inline element*/
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="h1">Welcome to the  World of Borders</h1>
+    <p id="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, maiores.</p>
+    <p id="p2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident quibusdam accusantium mollitia sit fugit modi enim alias corporis aliquam exercitationem?</p>
+    <span>Lorem ipsum dolor sit amet.</span>
+
+  
+</body>
+</html>
