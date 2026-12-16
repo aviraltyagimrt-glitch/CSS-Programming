@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    border: solid black 2px;
+    background-color: aqua;
+    margin: 20px;
+}
+.div1{
+    border: solid blue 2px;
+    background-color: bisque;
+    height: 150px;
+    width: 150x;
+    margin: 50px;
+    padding: 20px;
+}
+span{
+    border: solid red 2px;
+    background-color: burlywood;
+    display: inline-block;
+    /* height: 100px;
+    width: 100px;       Height and Width Functions Doesn't work with span tag because it's an inline element untill and unless you change it's display property to block or inline-block*/
+    margin: 10px;
+    padding: 10px;
+    height: 200px;
+    width: 300px;
+}
+p{
+    border: solid green 2px;
+    background-color: darkorchid;
+}
