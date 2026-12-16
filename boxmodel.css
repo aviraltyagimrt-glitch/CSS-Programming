@@ -1,0 +1,47 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+} /* '*' is an universal element changes written in it will be applied to all tags and element untill or unless overwritten*/
+h1
+{
+    background-color: aqua;
+    /* margin: 0px;
+    padding: 0px; */
+}
+#p1
+{
+    border-style: solid;
+    border-color: blue;
+    height: 110px;
+    width: 250px;
+    background-color: crimson;
+    color: white;
+    font-style:italic;
+    font-weight: 200;
+    /* margin: 50px;
+    padding: 25px; */
+}
+#p2
+{
+    border-style: solid;
+    border-color: deeppink;
+    background-color: bisque;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    /* margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+    margin-right: 50px; */
+    /* margin: 30px 20px 30px 20px; First one is for top, second = right , third = bottom & fourth = left  */
+    /* margin: 50px 100px; First one is for top and bottom and the last one is for left and right */
+    /* margin: 10px 20px 30px; First = Top, Second = Left&Right and Third = Bottom*/
+    /* padding-top: 25px;
+    padding-bottom: 25px;
+    padding-left: 25px;
+    padding-right: 25px; */
+    /* padding: 100px 100px; First one = top and bottom , 2nd one = left and right */
+    /* padding: 100px 100px 50px 25px; /* Top , Right , Bottom & left */
+    /* padding: 100px 50px 25px; Top , Left&Right , Bottom */
+
+}
