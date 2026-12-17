@@ -1,0 +1,40 @@
+#img1
+{
+    height: 200px;
+    width: 200px;
+    float: right; /* Cheeze bilkul right side mein float karengi */
+}
+#img2
+{
+    height: 200px;
+    width: 200px;
+    float: right;
+    clear: right; /* ye jo bhi cheez right mein hogi usse bilkul clear kar dega */
+}
+.wrapper
+{
+    border: solid black 2px;
+    background-color: aqua;
+    height: 500px;
+    width: 500px;
+    overflow: visible; /* Isme overflow visible rehta haii */
+    /* overflow: auto; */ /* Isme browser apne aap select karta haii*/
+    /* overflow: scroll; */ /* Isme scroll kar sakte haii horizontally and vertically overflow ko aur woh neeche adjust ho jata haii */
+    /* overflow: hidden; */ /* Isme overflow hi hidden ho jata haii */
+
+}
+#p1{
+    border: red 2px solid;
+    height: 200px;
+    width: 200px;
+}
+#p2{
+    border: red 2px solid;
+    height: 200px;
+    width: 200px;
+}
+#p3{
+    border: red 2px solid;
+    height: 200px;
+    width: 200px;
+}
