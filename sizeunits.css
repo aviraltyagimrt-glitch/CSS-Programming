@@ -1,0 +1,73 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+/* .c1
+{
+    border: solid black 2px;
+    background-color: aqua;
+    width: 50%; (unit - % batati haii ki parent class ke respect mein kitna % height and width rehni haii ye ek relative pixel haii)
+    height: 10%;
+}
+.parent
+{
+    border: solid black 2px;
+    background-color: crimson;
+    width: 80%; 
+    height: 400px;
+}
+.child
+{
+    border: solid black 2px;
+    background-color: rgb(97, 20, 220);
+    width: 30%;
+    height: 25%;
+} */
+/* .parent2
+{
+    border: solid black 2px;
+    background-color: deeppink;
+    height: 100px; (unit - px(pixel) 1 pixel = 1/96 of an inch and ye ek absolute unit haii and ye do tarah ke hote haii solid pixel(these pixels are the actual screen pixels that fit's into per inch of a screen also called hardware dots in form of rgb) & logical pixel(which are used to give the sizes on screen on screen in css)
+    width: 400px;
+}
+.child2
+{
+    border: solid blue 2px;
+    background-color: aqua;
+    height: 50px;
+    width: 300px;
+}
+#p1
+{
+    font-size: 10px;
+} */
+/* .parent3{
+    background-color: aqua;
+    border: solid red 2px;
+    height: 100vh; (unit - viewheight and viewwidth together called viewports units , ye screen pe kitna % total dikhna chhaiye pure web page pe woh decide karte haii)
+    width: 100vw;
+} */
+/* .parent4{
+    background-color: aqua;
+    border: solid red 2px;
+    height: 500px;
+    width: 1000px;
+    font-size: 10px;
+}
+.class4
+{
+    border: solid black 2px;
+    background-color: crimson;
+
+}
+#hd
+{
+    font-size: 10em; (unit - em iss unit mein jo size haii woh parent class pe depend karta haii jitna pixel size parent class ka hoga aur jitna iska hoga ye usse jaake multiply ho jayega)
+} */
+#span1
+{
+    font-size: 10rem; /* Unit - rem , this unit depends upon the size of html declared element at the top in the boilerplate code and it directly get's multiplied by it */
+}
+/* PPI VS DPI :- PPI is the actual pixels fitted in the screen per inches
+                 DPI is the number of dots that a physical printer prints in an inch of an paper*/ 
