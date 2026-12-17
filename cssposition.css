@@ -1,0 +1,44 @@
+.container
+{
+    position: static; /* Starting mein agar kuch bhi define nahi haii then position static hii rehti haii*/
+    height: 800px;
+    width: 1200px;
+    background-color: aqua;
+    border: solid black 2px;
+    /*position: relative;*/ /* Gap Maintained rehta haii cheez apna gap fixed as it is chodh ke chali jaati haii*/
+}
+#img1{
+    height: 100px;
+    width: 100px;
+    position: relative; /* Gap maintained rehta haii jis chhez ke upar ye property aap apply karoge*/
+    top: 50px;
+    left: 50px;
+}
+#img2{
+    height: 100px;
+    width: 100px;
+    position: absolute; /* gap maintaied nahi rehta and position overlap ho jati haii */
+    top: 80px;
+    left: 1080px;
+}
+#img3{
+    height: 100px;
+    width: 100px;
+    position: fixed; /* Position fixed rehti haii throughout the webpage*/
+    top: 50px;
+    left: 500px;
+}
+#img4{
+    height: 100px;
+    width: 100px;
+    position: sticky; /* Position jis class ke andar jaha tak stick karna chahte ho apne according utna stick kar sakte hoo throughout the webpage nahi bss apni parent class mein jaha tak*/
+    top: 50px;
+    left: 350px;
+}
+.wrapper
+{
+    background-color: coral;
+    border: solid 2px black;
+    height: 1500px;
+
+}
