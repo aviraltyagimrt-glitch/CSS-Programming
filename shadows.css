@@ -1,0 +1,50 @@
+:root
+{
+    --primarycolor: yellow;
+    --custonwidth: 100px;
+}
+.container
+{
+    margin: 4px;
+    padding: 2px;
+    border: solid var(--primarycolor) 2px;
+    height: 600px;
+    width: 600px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box
+{
+    border: solid black 4px;
+    background-color: bisque;
+    height: 300px;
+    width: 300px;
+    /* box-shadow: 10px 20px brown; */ /* x offset , y offset , color*/
+    /* box-shadow: 10px 20px 30px brown; */ /* x offset, y offset, blur offset, color */
+    /* box-shadow: 20px 10px 15px 25px black x offset, y offset, blur offset, radius spread,  color */
+    /* box-shadow: inset 15px 10px yellow; inset means andar aayegi shadow */
+    /* box-shadow: 20px 10px red inset, 20px 20px green; Multiple shadows using single line*/
+}
+p
+{
+    color: grey;
+    font-weight: 500;
+    font-size: 20px;
+    /* text-shadow: 10px 15px goldenrod; */
+    /* text-shadow: goldenrod 2px 3px; */
+    /* text-shadow: goldenrod 5px 8px 10px; */
+    /* text-shadow: 10px 15px; */
+    text-shadow: 2px 2px 3px red , 1px 2px 1px green, 2px 2px 1px blue;
+}
+img
+{
+    height: 100px;
+    width: 100px;
+}
+button
+{
+    height: 20px;
+    width: 80px;
+}
