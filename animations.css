@@ -20,22 +20,29 @@
     width: 200px;
     border: solid black 4px;
     border-radius: 5px;
-    display: flex;
-    flex-direction: row;
-    animation-name: none;
+    position: relative;
+    animation-name: movementtowardsright;
+    animation-duration: 4s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
 }
+
 .div2
 {
     border: solid black 2px;
     border-radius: 10px;
-    height: 10px;
-    width: 10px;
+    height: 20px;
+    width: 20px;
     background-color: crimson;
     margin: 2px;
     padding: 4px;
-    display: flex;
-    flex-direction: row;
-    justify-content: end;
+    position: relative;
+    top:155px ;
+    /* Duration | easing-function | delay |
+    iteration-count | direction | fill-mode | play-state | name */
+    animation: 3s linear 0s infinite alternate both running slide
 
 }
 .div3
@@ -47,7 +54,62 @@
     width: 200px;
     border: solid black 4px;
     border-radius: 5px;
-    display: flex;
-    flex-direction: column;
-    align-items: end;
+    position: relative;
+    animation-name: movementtowardsleft;
+    animation-duration: 4s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+@keyframes movementtowardsright
+{
+    from
+    {
+        top: 0px;
+        left: 0px;
+       
+    }
+    to
+    {
+        left: 780px;
+        top: 0px;
+    }
+}
+@keyframes movementtowardsleft
+{
+    from
+    {
+        top: 300px;
+        left: 780px;
+       
+    }
+    to
+    {
+        top: 300px;
+        left: 0px;
+    }
+}
+@keyframes slide
+{
+    0%
+    {
+        top: 250px;
+        left: 110px;
+    }
+    25%
+    {
+        top: 280px;
+        left: 200px;
+    }
+    50%
+    {
+        top: 150px;
+        left: 750px;
+    }
+    100%
+    {
+        top: 100px;
+        left: 210px;
+    }
 }
