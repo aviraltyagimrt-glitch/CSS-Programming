@@ -1,0 +1,44 @@
+.container
+{
+    height: 100vh;
+    width: 100vw;
+    background-color: crimson;
+    border: solid black 2px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box
+{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    border: solid yellow 5px;
+    margin: auto;
+    padding: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+#p1
+{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight:bolder;
+}
+.box:hover
+{
+    /* transform: scale(2); */
+    /* transform: rotate(360deg); */
+    /* transform: skew(45deg); */
+    /* transform: translate(100px,-200px); */
+    /* matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY()). */
+    /* transform: matrix(45,20,2,100,-150); */
+    transform: matrix(1, 0, 0.5, 1, 50, 50);
+}
