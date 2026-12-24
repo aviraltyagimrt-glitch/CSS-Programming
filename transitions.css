@@ -1,0 +1,25 @@
+.container
+{
+    height: 500px;
+    width: 800px;
+    background-color: aquamarine;
+    margin: 2px;
+    padding: 2px;
+    border: solid black 5px;
+    /* transition: all; */
+    /* transition-duration: 3s;
+    transition-timing-function: linear;
+    transition-delay: none;*/
+    transition-property: all; 
+    /* transition: width-right 4s; */
+    /* transition: margin-right 4s 1s; */
+    /* transition: height 4s linear 1s; */
+    /* transition: all ease-in-out 1s; */
+    transition: height 4s , width 2s; 
+}
+.container:hover
+{
+    height: 300px;
+    width: 1200px;
+    background-color: crimson;
+}
