@@ -1,0 +1,119 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container
+{
+    height: 100vh;
+    width: 100vw;
+    background-color: cyan;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.box
+{
+    height: 90%;
+    width: 30%;
+    background: #833AB4;
+    background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(219, 64, 64, 1) 70%, rgba(255, 170, 51, 1) 100%);
+    border: solid black 2px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding-bottom: 20px;
+}
+#img1
+{
+    height: 25%;
+    width: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.payment
+{
+    border: solid black 2px;
+    height: 12%;
+    width: 80%;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 0.89) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 10px;
+    border-radius: 15px;
+}
+.rightbox
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.leftbox
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#img2
+{
+    border-bottom-left-radius: 12px;
+    border-top-left-radius: 12px;
+    width: 35%;
+}
+#p1
+{
+    color: whitesmoke;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    font-size: 15px;
+}
+#a1
+{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding-top: 10px;
+}
+#btn
+{
+    background-color:whitesmoke;
+    display: inline-block;
+    width: 200px;
+    height: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    color: whitesmoke;
+    background: #473f3f;
+    background: linear-gradient(90deg, rgba(71, 63, 63, 1) 0%, rgba(82, 51, 51, 1) 51%, rgba(36, 31, 31, 1) 100%);
+    border-radius: 12px;
+    border: 2px solid black;
+    font-size: 15px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+h2
+{
+    color: whitesmoke;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    padding-top: 5px;
+}
+#p2
+{
+    color: whitesmoke;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    padding-left: 15px;
+}
+#a2
+{
+    color: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
