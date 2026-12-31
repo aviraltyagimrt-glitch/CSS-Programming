@@ -1,0 +1,58 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container
+{
+    height: 100vh;
+    width: 100vw;
+    border: solid black 2px;
+    background-color: blanchedalmond;
+    padding: 20px;
+    gap: 20px;
+    display: grid;
+    grid-template-areas: 
+    "Header Header Header"
+    "Sidebar Content1 Content2"
+    "Sidebar Content3 Content3"
+    "Footer Footer Footer";
+}
+.item
+{
+    height: auto;
+    width: auto;
+    border: solid black 2px;
+    background-color: crimson;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#Header
+{
+    grid-area: Header;
+}
+#Sidebar
+{
+    grid-area: Sidebar;
+}
+#Content1
+{
+    grid-area: Content1;
+}
+#Content2
+{
+    grid-area: Content2;
+}
+#Content3
+{
+    grid-area: Content3;
+}
+#Footer
+{
+    grid-area: Footer;
+}
