@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container
+{
+    height: 100vh;
+    width: 100vw;
+    border: solid black 2px;
+    background-color: aqua;
+    padding: 20px;
+    gap: 20px;
+    display: grid;
+    /* grid-template-columns: repeat(auto-fill,minmax(250px,400px)); */ /* Autofill empty space chodh deta haii matlab agar minimum 200px ki width haii column ki aur 1000px ka space haii and sirf 2 item haii toh ye 2 column banayega 200 200 px ke baaki 600px empty chodh dega unhe strech nahi karega wahi autofit 500 500 px ke do column banadega jisse woh 600px na bache aur strech kar dega column ko*/
+    grid-template-columns: repeat(auto-fit,minmax(250px,400px));
+}
+.item
+{
+    color:black;
+    border: solid black 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    height: auto;
+    width: auto;
+}
